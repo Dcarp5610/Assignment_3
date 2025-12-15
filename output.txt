@@ -1,0 +1,81 @@
+﻿Welcome to the Students Enrollment system
+What would you like to do today?
+-Add a student? enter 1
+-Search for student 2
+-Edit student info? enter 3
+-Remove a student? enter 4
+-Print the student list? enter 5
+-Save the data to a file? enter 6
+Enter id of the student, followed by the student's information.
+Id: First name: Last name: GPA: Semester: Student Enrolled in the system
+1	John	Doe	3.2	1
+Do you want to add more students? y(yes)/n(no) Id: First name: Last name: GPA: Semester: Student Enrolled in the system
+2	Emy	Miller	4.0	1
+Do you want to add more students? y(yes)/n(no) Id: First name: Last name: GPA: Semester: Incorrect Id. Id already exist in the system.
+Do you want to add more students? y(yes)/n(no) Id: First name: Last name: GPA: Semester: Student Enrolled in the system
+3	Sara	Gray	2.8	3
+Do you want to add more students? y(yes)/n(no) What you like to continue(y/yes), or exit the program(n/no)? What would you like to do today?
+-Add a student? enter 1
+-Search for student 2
+-Edit student info? enter 3
+-Remove a student? enter 4
+-Print the student list? enter 5
+-Save the data to a file? enter 6
+To search using the Id enter 1. To search using the first name and last name enter 2. Enter -1 to return to the previous menu
+Please Enter the id of the student: Student found  2	Emy	Miller	4.0	1
+To search using the Id enter 1. To search using the first name and last name enter 2. Enter -1 to return to the previous menu
+Please Enter the first name of the student: Please Enter the last name of the student: Student not found
+To search using the Id enter 1. To search using the first name and last name enter 2. Enter -1 to return to the previous menu
+Please Enter the first name of the student: Please Enter the last name of the student: Student found  3	Sara	Gray	2.8	3
+To search using the Id enter 1. To search using the first name and last name enter 2. Enter -1 to return to the previous menu
+What you like to continue(y/yes), or exit the program(n/no)? What would you like to do today?
+-Add a student? enter 1
+-Search for student 2
+-Edit student info? enter 3
+-Remove a student? enter 4
+-Print the student list? enter 5
+-Save the data to a file? enter 6
+Enter the id of the student. Enter -1 to return to the previous menu First name: Last name: GPA: Semester: Student's new info is  2	Emmy	Miller	3.2	1
+Enter the id of the student. Enter -1 to return to the previous menu What you like to continue(y/yes), or exit the program(n/no)? What would you like to do today?
+-Add a student? enter 1
+-Search for student 2
+-Edit student info? enter 3
+-Remove a student? enter 4
+-Print the student list? enter 5
+-Save the data to a file? enter 6
+Enter id of the student, followed by the student's information.
+Id: First name: Last name: GPA: Semester: Student Enrolled in the system
+4	Emmy	Miller	3.2	2
+Do you want to add more students? y(yes)/n(no) Id: First name: Last name: GPA: Semester: Incorrect Id. Id already exist in the system.
+Do you want to add more students? y(yes)/n(no) Id: First name: Last name: GPA: Semester: Student Enrolled in the system
+5	Sean	Johnson	3.2	4
+Do you want to add more students? y(yes)/n(no) What you like to continue(y/yes), or exit the program(n/no)? What would you like to do today?
+-Add a student? enter 1
+-Search for student 2
+-Edit student info? enter 3
+-Remove a student? enter 4
+-Print the student list? enter 5
+-Save the data to a file? enter 6
+Enter id of the student that you want to remove from the students' registry.
+id: Student removed
+Do you want to remove more students? y(yes)/n(no) What you like to continue(y/yes), or exit the program(n/no)? What would you like to do today?
+-Add a student? enter 1
+-Search for student 2
+-Edit student info? enter 3
+-Remove a student? enter 4
+-Print the student list? enter 5
+-Save the data to a file? enter 6
+1	John	Doe	3.2	1
+3	Sara	Gray	2.8	3
+4	Emmy	Miller	3.2	2
+5	Sean	Johnson	3.2	4
+What you like to continue(y/yes), or exit the program(n/no)? What would you like to do today?
+-Add a student? enter 1
+-Search for student 2
+-Edit student info? enter 3
+-Remove a student? enter 4
+-Print the student list? enter 5
+-Save the data to a file? enter 6
+Data saved to local file successfully!
+What you like to continue(y/yes), or exit the program(n/no)? Data saved to local file successfully!
+Goodbye!
